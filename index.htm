@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Tailwind CSS Template</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="bg-blue-600">
+        <div class="flex text-white justify-between items-center p-5">
+            <div>
+                <h1 class="text-2xl bold font-bold">My Website</h1>
+            </div>
+            <div>
+                <ul class="hidden sm:hidden md:flex lg:flex gap-6 pr-5 text-[18px]">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="flex sm:flex md:hidden lg:hidden">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="bg-gray-200">
+            <div class="bg-blue-500 text-white text-center p-20">
+                <h1 class="text-5xl pb-5 font-bold">Welcome to My Website</h1>
+                <h5 class="pb-5 text-[20px]">A simple and clean Tailwind CSS template</h5>
+                <button
+                    class="bg-white text-blue-600 px-8 py-3 mt-7 rounded-full font-semibold shadow-lg hover:bg-gray-100 transition"">Explore Services</button>
+            </div>
+            <div class="text-center">
+                    <h2 class="text-4xl font-semibold pt-23 mb-8">Our Services</h2>
+                    <div class="flex flex-col md:flex-row gap-6 justify-center">
+                        <div class="bg-white rounded-lg shadow-lg p-6 mb-20">
+                            <h3 class="text-xl font-semibold mb-4">Web Design</h3>
+                            <p class="text-gray-700">Create stunning and responsive websites that look great on any
+                                device.</p>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6 mb-20">
+                            <h3 class="text-xl font-semibold mb-4">Web Development</h3>
+                            <p class="text-gray-700">Build modern and scalable web applications with the latest
+                                technologies.</p>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6 mb-20">
+                            <h3 class="text-xl font-semibold mb-4">SEO Optimization</h3>
+                            <p class="text-gray-700">Improve your website's visibility on search engines and grow your
+                                business.</p>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-gray-800 text-white py-6 text-center ">
+        <p>© 2025 My Website. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
